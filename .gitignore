@@ -1,0 +1,12 @@
+# build artifacts
+build/
+build-cmake/
+
+# vendor-run outputs (golden/ inputs+outputs ARE tracked — they're the contract)
+verify/porting/*
+verify/result/*
+!verify/porting/.gitkeep
+!verify/result/.gitkeep
+
+# OS
+.DS_Store
